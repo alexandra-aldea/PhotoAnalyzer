@@ -1,0 +1,58 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Build directories and files
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+Makefile2
+install_manifest.txt
+compile_commands.json
+
+# Binaries and objects
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.dylib
+*.so
+*.so.*
+*.dll
+*.exe
+*.out
+*.app
+
+# Debugging/diagnostics
+*.pdb
+*.ilk
+*.dSYM/
+*.log
+
+# Generated outputs
+/OutputCategories/
+metrics_log.txt
+
+# IDE/project settings
+.idea/
+.vs/
+
+# VSCode - keep workspace settings if desired
+#.vscode/
+
+# Cache/temp
+*.tmp
+*.swp
+*.swo
+*.cache
+
+# Python/mac helpers (if any stray)
+__pycache__/
+*.pyc
+
+# Docs
+run_instructions.rtf
